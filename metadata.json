@@ -1,0 +1,8 @@
+{
+  "name": "Remix   Tes Sumatif Bahasa inggris FIX",
+  "description": "Aplikasi Tes Sumatif  Kelas VI SD Negeri 3 Loloan Timur dengan 4 tahap tes, sinkronisasi Google Spreadsheet, unduh PDF naskah \u0026 hasil tes, serta panel guru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
